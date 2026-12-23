@@ -31,7 +31,7 @@ def main():
     frames=sorted(int(k[1:].split("_")[0]) for k in q.files if k.startswith("k") and k.endswith("_fin"))
     S=np.zeros((Z4.shape[0],W),np.float32)
     for k in frames: S[k]=q["k%d_s"%k]
-    mD=Net(3,base=32).cuda(); mD.load_state_dict(torch.load(r"D:/tmp/work/X5_e2e_D.pth")); mD.eval()
+    mD=Net(3,base=32).cuda(); mD.load_state_dict(torch.load(r"D:/tmp/work/Z3_D_strat10.pth")); mD.eval()
     mR=NetR(base=32).cuda(); mR.load_state_dict(torch.load(r"D:/tmp/work/X7_raw_only.pth")); mR.eval()
     preds={"D":{}, "R":{}}; rows=[]
     for k in frames:
