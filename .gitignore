@@ -1,0 +1,9 @@
+# data and large caches / outputs
+data/
+result/
+work/*.npy
+work/*.npz
+work/*.json.tmp
+__pycache__/
+*.pyc
+.workbuddy/
